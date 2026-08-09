@@ -1,0 +1,148 @@
+{
+  "users": {
+    "standardUser": {
+      "username": "standard_user",
+      "password": "secret_sauce"
+    },
+    "lockedOutUser": {
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "expectedError": "Epic sadface: Sorry, this user has been locked out."
+    },
+    "problemUser": {
+      "username": "problem_user",
+      "password": "secret_sauce"
+    },
+    "performanceGlitchUser": {
+      "username": "performance_glitch_user",
+      "password": "secret_sauce"
+    },
+    "errorUser": {
+      "username": "error_user",
+      "password": "secret_sauce"
+    },
+    "visualUser": {
+      "username": "visual_user",
+      "password": "secret_sauce"
+    },
+    "invalidUser": {
+      "username": "test",
+      "password": "test",
+      "expectedError": "Username and password do not match any user in this service"
+    }
+  },
+  "products": {
+    "backpack": "Sauce Labs Backpack",
+    "bikeLight": "Sauce Labs Bike Light",
+    "boltTShirt": "Sauce Labs Bolt T-Shirt",
+    "fleeceJacket": "Sauce Labs Fleece Jacket",
+    "onesie": "Sauce Labs Onesie",
+    "redTShirt": "Test.allTheThings() T-Shirt (Red)"
+  },
+  "checkoutInfo": {
+    "valid": {
+      "firstName": "Jane",
+      "lastName": "Doe",
+      "postalCode": "12345"
+    }
+  },
+  "loginSuccessUsers": [
+    "standardUser",
+    "problemUser",
+    "errorUser",
+    "visualUser"
+  ],
+  "loginValidationCases": [
+    {
+      "username": "",
+      "password": "secret_sauce",
+      "expectedError": "Username is required"
+    },
+    {
+      "username": "standard_user",
+      "password": "",
+      "expectedError": "Password is required"
+    },
+    {
+      "username": "",
+      "password": "",
+      "expectedError": "Username is required"
+    }
+  ],
+  "checkoutValidationCases": [
+    {
+      "firstName": "",
+      "lastName": "test2",
+      "postalCode": "12345",
+      "expectedError": "First Name is required"
+    },
+    {
+      "firstName": "test3",
+      "lastName": "",
+      "postalCode": "12345",
+      "expectedError": "Last Name is required"
+    },
+    {
+      "firstName": "test1",
+      "lastName": "test2",
+      "postalCode": "",
+      "expectedError": "Postal Code is required"
+    }
+  ],
+  "sortOptions": [
+    {
+      "option": "Price (low to high)",
+      "direction": "ascending"
+    },
+    {
+      "option": "Price (high to low)",
+      "direction": "descending"
+    }
+  ],
+   "productsinfo": {
+    "Sauce Labs Backpack": {
+      "name":"Sauce Labs Backpack",
+      "description": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.",
+      "price": "$29.99"
+    },
+    "Sauce Labs Bike Light": {
+      "name":"Sauce Labs Bike Light",
+      "description": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.",
+      "price": "$9.99"
+    },
+    "Sauce Labs Bolt T-Shirt": {
+      "name":"Sauce Labs Bolt T-Shirt",
+      "description": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.",
+      "price": "$15.99"
+    },
+    "Sauce Labs Fleece Jacket": {
+      "name":"Sauce Labs Fleece Jacket",
+      "description": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office.",
+      "price": "$49.99"
+    },
+    "Sauce Labs Onesie": {
+       "name":"Sauce Labs Onesie",
+      "description": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel.",
+      "price": "$7.99"
+    },
+    "Test.allTheThings() T-Shirt (Red)": {
+       "name":"Test.allTheThings() T-Shirt (Red)",
+      "description": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a test. Super-soft and comfy ringspun combed cotton.",
+      "price": "$15.99"
+    }
+  },
+  "footerLinks": [
+    {
+      "icon": "Twitter",
+      "url": "x.com"
+    },
+    {
+      "icon": "Facebook",
+      "url": "facebook.com"
+    },
+    {
+      "icon": "LinkedIn",
+      "url": "linkedin.com"
+    }
+  ]
+}
