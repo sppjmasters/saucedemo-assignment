@@ -1,15 +1,28 @@
 import { Before, After, BeforeAll, AfterAll, Status, ITestCaseHookParameter, setDefaultTimeout } from '@cucumber/cucumber';
-import { chromium, Browser } from 'playwright';
+import { chromium, Browser, request } from 'playwright';
 import { CustomWorld } from './world';
 setDefaultTimeout(15 * 1000);
 
 let browser: Browser;
 
-export const BASE_URL = 'https://www.saucedemo.com/';
+//export const BASE_URL = 'https://rahulshettyacademy.com/client/#/auth/login';
+//export const BASE_URL = 'https://rahulshettyacademy.com/angularpractice/';
+export const BASE_URL = 'https://practice-automation.com/popups/';
 
 
 BeforeAll(async function () {
   browser = await chromium.launch({ headless: false });
+  /*const apicon = await request.newContext();
+  const apiresponse = await apicon.post('https://rahulshettyacademy.com/api/ecom/auth/login', {
+    data: {
+      userEmail: "spandanamasters25@gmail.com",
+      userPassword: "Testing01"
+    }
+  });
+  const json = await apiresponse.json();
+  const token = await json.token;
+ await console.log(token)*/;
+
 });
 
 Before(async function (this: CustomWorld) {

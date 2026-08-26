@@ -7,12 +7,13 @@ import { CartPage } from '../pages/CartPage';
 import { CheckoutInfoPage } from '../pages/CheckoutInfoPage';
 import { CheckoutOverviewPage } from '../pages/CheckoutOverviewPage';
 import { CheckoutCompletePage } from '../pages/CheckoutCompletePage';
+import { RahulShettylogin } from '../pages/RahulShettylogin';
 
 export class CustomWorld extends World {
   browser!: Browser;
   context!: BrowserContext;
   page!: Page;
-
+RahulShettylogin!: RahulShettylogin;
   loginPage!: LoginPage;
   inventoryPage!: InventoryPage;
   homepage!:HomePage;
@@ -36,6 +37,7 @@ export class CustomWorld extends World {
     this.checkoutOverviewPage = new CheckoutOverviewPage(this.page);
     this.checkoutCompletePage = new CheckoutCompletePage(this.page);
     this.homepage = new HomePage(this.page);
+    this.RahulShettylogin = new RahulShettylogin(this.page);
   }
 }
 

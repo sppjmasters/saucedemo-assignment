@@ -17,7 +17,8 @@ export class HomePage {
    cartLink: Locator;
    twitter: Locator;
   facebook: Locator;
-  linkedIn: Locator
+  linkedIn: Locator;
+  rahulhomepage:Locator;
 
   constructor(page: Page) {
     this.page = page;
@@ -31,11 +32,16 @@ export class HomePage {
     this.cartLink = page.locator('.shopping_cart_link');
     this.twitter= page.locator('.social_twitter');
   this.facebook = page.locator('.social_facebook');
-  this.linkedIn= page.locator('.social_linkedin');}
+  this.linkedIn= page.locator('.social_linkedin');
+  this.rahulhomepage = page.locator('.blinkingText').first();}
 
   async openMenu(): Promise<void> {
     await this.menuButton.click();
   }
+
+async isLanded():Promise<boolean>{
+  return await this.rahulhomepage.isVisible();
+}
 
   async logout(): Promise<void> {
     await this.openMenu();

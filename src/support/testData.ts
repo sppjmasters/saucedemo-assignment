@@ -26,7 +26,15 @@ export interface SortOption {
   option: string;
   direction: 'ascending' | 'descending';
 }
-
+export interface creds{
+  username: string;
+  password: string;
+}
+export interface angularcreds{
+  name: string;
+  email: string;
+  password:string;
+}
 export interface FooterLink {
   icon: string;
   url: string;
@@ -41,6 +49,8 @@ interface TestDataShape {
   productsinfo: Record<string, ProductDetails>;
   checkoutInfo: { valid: { firstName: string; lastName: string; postalCode: string } };
   loginSuccessUsers: string[];
+  creds: {username:string,password:string};
+  angularcreds: {name:string,email:string,password:string};
   loginValidationCases: LoginValidationCase[];
   checkoutValidationCases: CheckoutValidationCase[];
   sortOptions: SortOption[];
@@ -64,6 +74,17 @@ export function getUser(key:string) {
         );
     } 
     return td;
+}
+
+export function getCreds(){
+const td = data.creds;
+return td;
+
+}
+
+export function getangularcreds(){
+  const td = data.angularcreds;
+  return td;
 }
 
 export function getExpectedLoginError(key: string): string {

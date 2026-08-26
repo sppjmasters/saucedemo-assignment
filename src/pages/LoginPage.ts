@@ -6,6 +6,9 @@ export class LoginPage {
    password: Locator;
    loginButton: Locator;
    errorMessage: Locator;
+   rahulLoginButton:Locator;
+   loginemail:Locator;
+   loginpassword:Locator;
 
   constructor(page: Page) {
     this.page = page;
@@ -13,6 +16,9 @@ export class LoginPage {
     this.password = page.locator('#password');
     this.loginButton = page.locator('#login-button');
     this.errorMessage = page.locator('[data-test="error"]');
+    this.rahulLoginButton = page.locator('#login');
+    this.loginemail = page.locator('#userEmail');
+    this.loginpassword = page.locator('#userPassword');
   }
 
   async goto(baseUrl: string): Promise<void> {
@@ -23,11 +29,17 @@ export class LoginPage {
     await this.username.fill(username);
     await this.password.fill(password);
   }
+  async fillCredentialsrahulshetty(username: string, password: string): Promise<void> {
+    await this.loginemail.fill(username);
+    await this.loginpassword.fill(password);
+  }
 
   async submit(): Promise<void> {
     await this.loginButton.click();
   }
-
+async clickRahulLogin():Promise<void>{
+    await this.rahulLoginButton.click();
+}
   /** Convenience wrapper for callers that don't need the fill/submit split (e.g. looping steps). */
   async login(username: string, password: string): Promise<void> {
     await this.fillCredentials(username, password);
