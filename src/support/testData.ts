@@ -57,7 +57,7 @@ interface TestDataShape {
   footerLinks: FooterLink[];
 }
 
-const data = testData as TestDataShape;
+const data = testData as unknown as TestDataShape;
 
 
 export function getUser(key:string) {
