@@ -11,7 +11,7 @@ export const BASE_URL = 'https://practice-automation.com/popups/';
 
 
 BeforeAll(async function () {
-  browser = await chromium.launch({ headless: false });
+  browser = await chromium.launch({ headless: true });
   /*const apicon = await request.newContext();
   const apiresponse = await apicon.post('https://rahulshettyacademy.com/api/ecom/auth/login', {
     data: {
