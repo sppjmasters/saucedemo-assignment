@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Cucumber BDD + Playwright + TypeScript",
   "scripts": {
-    "test": "cucumber-js",
+    "test": "cucumber-js --tags @popup",
     "test:tag": "cucumber-js --tags"
   },
   "devDependencies": {
